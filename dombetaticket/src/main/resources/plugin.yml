@@ -1,0 +1,21 @@
+name: DomBetaTicket
+version: 1.0.0
+main: net.domcraft.dombetaticket.DomBetaTicketPlugin
+api-version: '1.21.8'
+softdepend: [MySqlPlayerBridge]
+commands:
+  betaticket:
+    description: クローズドβ参加チケット
+    aliases: [bt]
+    permission: dombetaticket.use
+    permission-message: '§6[β]§r まだ使えません。開始のお知らせをお待ちください'
+    usage: /betaticket
+permissions:
+  dombetaticket.use:
+    description: クローズドβ参加チケットの利用
+    default: op
+  dombetaticket.admin:
+    description: クローズドβ参加チケットの管理
+    default: op
+    children:
+      dombetaticket.use: true

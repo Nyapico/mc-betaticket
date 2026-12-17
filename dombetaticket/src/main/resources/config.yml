@@ -1,0 +1,16 @@
+server-name: hub
+sync-interval-seconds: 30
+claim-cooldown-seconds: 3
+sweep:
+  join-delay-ticks: 100
+  scan-interval-seconds: 300
+database:
+  host: localhost
+  port: 3306
+  database: minecraft
+  username: ""
+  password: ""
+  useSSL: false
+  allowPublicKeyRetrieval: true
+  characterEncoding: UTF-8
+  serverTimezone: Asia/Tokyo
